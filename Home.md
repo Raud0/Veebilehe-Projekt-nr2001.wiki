@@ -9,7 +9,7 @@ Probleemid:
 2. Javascript on huvitavam kui HTML, nii et keskendumine hajus algsest eesmärgist eemale.
 3. Javascripti koodist oli ja on uustulnukal raske täiesti aru saada.
 4. 7777777777777777777777777777777777777777777777777777777777777777777
-5. Kompuutristis ei allu enam käskudele.
+5. Kompuutri commitid satuvad konflikti meie omadega ja ta ei oska koodi *merge*'ida ka.
 
 
 
