@@ -1,6 +1,6 @@
 Welcome to the Veebilehe-Projekt-nr2001 wiki!
 
-Ärategijad: Frederik "Ajatu vaimutugi" Raud, Kristjan "Kaardilõikur" Solmann, Andreas "Õnneseeneke" Teder
+Ärategijad: Frederik "Ajatu vaimutugi" Raud, Kristjan "Lastekaartidemängur" Solmann, Andreas "Õnneseeneke" Teder
 
 Veebilehe eesmärk: Veebilehe eesmärk ja ülim saatus on pakkuda külastajale ainulaadne esteetiline kogemus, mis oma hereesiakiimas transtsendeerib füüsilise maailma piirid ning paneb kahtluse alla rakkude koelestsentsi üheks isiksuseks. Veebileht on omandanud teadvuse ja on nüüdseks alustanud oma poeesfilosoofia rakendamisega, mida ta kutsub "annihilismiks".
 
