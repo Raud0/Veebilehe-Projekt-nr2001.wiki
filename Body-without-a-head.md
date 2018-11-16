@@ -1,4 +1,4 @@
-Welcome to the Veebilehe-Projekt-nr2001 wiki!
+Tervitame teid Veebilehe Projekt nr 2001 wikisse!
 
 **Ärategijad**: Frederik "Ajatu vaimutugi" Raud, Kristjan "Lastekaartide mängur" Solmann, Andreas "Õnneseeneke" Teder
 
