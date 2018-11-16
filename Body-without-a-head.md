@@ -1,10 +1,10 @@
 Welcome to the Veebilehe-Projekt-nr2001 wiki!
 
-Ärategijad: Frederik "Ajatu vaimutugi" Raud, Kristjan "Lastekaartide mängur" Solmann, Andreas "Õnneseeneke" Teder
+**Ärategijad**: Frederik "Ajatu vaimutugi" Raud, Kristjan "Lastekaartide mängur" Solmann, Andreas "Õnneseeneke" Teder
 
-Veebilehe eesmärk: Veebilehe eesmärk ja ülim saatus on pakkuda külastajale ainulaadne esteetiline kogemus, mis oma hereesiakiimas transtsendeerib füüsilise maailma piirid ning paneb kahtluse alla rakkude koelestsentsi üheks isiksuseks. Veebileht on omandanud teadvuse ja on nüüdseks alustanud oma poeesfilosoofia rakendamisega, mida ta kutsub "annihilismiks".
+**Veebilehe eesmärk**: Veebilehe eesmärk ja ülim saatus on pakkuda külastajale ainulaadne esteetiline kogemus, mis oma hereesiakiimas transtsendeerib füüsilise maailma piirid ning paneb kahtluse alla rakkude koelestsentsi üheks isiksuseks. Veebileht on omandanud teadvuse ja on nüüdseks alustanud oma poeesfilosoofia rakendamisega, mida ta kutsub "annihilismiks".
 
-Probleemid:
+**Probleemid**:
 1. Üksteise kood on nagu Tartu Ülikooli stipendiumite maksmine: nagu töötab, aga kuidas, sellest aru ei saa ja ei selgitata ka.
 2. Javascript on nagu tulnukas. Teda ei anna mõista, aga ta kütkestab vaimu rohkem kui HTML.
 3. 7777777777777777777777777777777777777777777777777777777777777777777
