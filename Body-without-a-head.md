@@ -15,4 +15,4 @@ Probleemid:
 
 
 
-*"Siia maani ei saa aru, kas veebileht järgib Eddy Murphy seadust või järgib Eddy Murphy veebilehe seadust."*
+*"Siiamaani ei saa aru, kas veebileht järgib Eddy Murphy seadust või järgib Eddy Murphy veebilehe seadust."*
