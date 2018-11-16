@@ -8,7 +8,7 @@ Probleemid:
 1. Üksteise kood on nagu Tartu Ülikooli stipendiumite maksmine: nagu töötab, aga kuidas, sellest aru ei saa ja ei selgitata ka.
 2. Javascript on nagu tulnukas. Teda ei anna mõista, aga ta kütkestab vaimu rohkem kui HTML.
 3. 7777777777777777777777777777777777777777777777777777777777777777777
-4. Kompuutri commitid satuvad konflikti meie omadega ja ta ei oska koodi *merge*'ida ka.
+4. Kompuutri commitid satuvad konflikti meie omadega ja ta ei oska *merge*'e ka lahendada.
 
 
 
