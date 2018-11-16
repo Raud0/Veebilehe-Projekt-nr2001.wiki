@@ -10,3 +10,5 @@ Probleemid:
 3. Javascripti koodist oli ja on uustulnukal raske täiesti aru saada.
 4. 7777777777777777777777777777777777777777777777777777777777777777777
 5. Kompuutristis ei allu enam käskudele.
+
+**"Siia maani ei saa aru, kas veebileht järgib Eddy Murphy seadust või järgib Eddy Murphy veebilehe seadust."**
