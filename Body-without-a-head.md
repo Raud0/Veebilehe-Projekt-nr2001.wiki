@@ -11,6 +11,9 @@ Tervitame teid Veebilehe Projekt nr 2001 wikisse!
 3. 7777777777777777777777777777777777777777777777777777777777777777777
 4. Kompuutri commitid satuvad konflikti meie omadega ja ta ei oska *merge*'e ka lahendada.
 
+**Töödejaotus**:
+Igal ühel oma dabid, nt. Frederikul Elevator, Andreasel JoJo, Solmannil ka mingi leht. Frederik tegi ka koodi erroritest vabastamist.
+Karmo ja Harem: Moraalne tugi
 
 
 
